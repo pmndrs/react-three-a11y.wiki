@@ -1,2 +1,128 @@
-Welcome to the react-three-a11y wiki!
+# Welcome to the react-three-a11y wiki! 
 
+## Props references
+
+<table>
+<thead>
+  <tr>
+    <th></th>
+    <th colspan="3">A11y Roles differences</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <th></th>
+    <th colspan="3">Roles</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td><b>content<b></td>
+    <td><b>button<b></td>
+    <td><b>link<b></td>
+  </tr>
+  <tr>
+    <td>cursor on hover</td>
+    <td>default</td>
+    <td>pointer</td>
+    <td>pointer</td>
+  </tr>
+  <tr>
+    <th></th>
+    <th colspan="3">Usable states</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td><b>content<b></td>
+    <td><b>button<b></td>
+    <td><b>link<b></td>
+  </tr>
+  <tr>
+    <td>hover</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td>focus</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td>pressed</td>
+    <td>❌</td>
+    <td>❌✅*</td>
+    <td>❌</td>
+  </tr>
+  <tr>
+    <th></th>
+    <th colspan="3">Required props</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td><b>content<b></td>
+    <td><b>button<b></td>
+    <td><b>link<b></td>
+  </tr>
+  <tr>
+    <td>role</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td>pressedDescription</td>
+    <td>❌</td>
+    <td>❌✅*</td>
+    <td>❌</td>
+  </tr>
+  <tr>
+    <td>activationMsg</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>❌</td>
+  </tr>
+  <tr>
+    <td>deactivationMsg</td>
+    <td>❌</td>
+    <td>❌✅*</td>
+    <td>❌</td>
+  </tr>
+  <tr>
+    <td>tabIndex</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td>href</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td>showAltText</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td>actionCall</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+  <tr>
+    <td>focusCall</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+  </tr>
+</tbody>
+</table>
