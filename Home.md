@@ -56,7 +56,7 @@
   </tr>
   <tr>
     <th></th>
-    <th colspan="3">Required props</th>
+    <th colspan="3">Usable props</th>
   </tr>
   <tr>
     <td></td>
