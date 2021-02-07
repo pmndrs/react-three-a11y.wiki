@@ -1,0 +1,54 @@
+When it comes to accessibility, some users might need to have an interface as still as possible or with a preferred color scheme.
+
+These are CSS medias features and this library expose two of them
+1. [prefers-color-scheme](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme)
+1. [prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion)
+
+While you don't necessarily require this library to access them, we provide an easy way to use them and listen to their changes.
+
+## Setup
+
+For that wrap your components inside the A11yUserPreferences component
+```jsx
+<A11yUserPreferences>
+  <My3dObject/>
+  <MySecond3dObject/>
+  [...]
+</A11yUserPreferences>
+```
+
+Then, you can access the preferences in each children component where you might need them.
+
+## Reduce motions / animations for the users that request it
+
+Some user on your website might need all animation turned off or limited to what's strictly nescessary.
+For those users, if your app has an animation going somewhere, consider cancelling it for those who request it.
+You can do it like so.
+```jsx
+const My3dObject = () => {
+  // this const will give you access to the user preferences
+  const userPrefs = useUserPreferences()
+  const mesh = useRef()
+
+  // Rotate mesh every frame
+  useFrame(() => {
+    //unless the user prefers reduced motion
+    if (!userPrefs.prefersReducedMotion) {
+      mesh.current.rotation.x = mesh.current.rotation.y += 0.01
+    }
+  })
+
+  return (
+    <mesh
+      ref={mesh}>
+      <boxBufferGeometry args={[1, 1, 1]} />
+      <meshStandardMaterial />
+    </mesh>
+  )
+}
+```
+
+## Adapt colour scheme depending on the user preference
+
+
+
