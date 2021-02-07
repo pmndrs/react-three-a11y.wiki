@@ -50,5 +50,20 @@ const My3dObject = () => {
 
 ## Adapt colour scheme depending on the user preference
 
+Some user on your website might need a darker / lighter theme. You can adapt your components according to it like so.
 
+```jsx
+const My3dObject = () => {
+  // this const will give you access to the user preferences
+  const userPrefs = useUserPreferences()
+  const mesh = useRef()
 
+  return (
+    <mesh
+      ref={mesh}>
+      <boxBufferGeometry args={[1, 1, 1]} />
+      <meshStandardMaterial color={userPrefs.prefersDarkScheme ? 'darkblue' : 'lightblue'} />
+    </mesh>
+  )
+}
+```
