@@ -18,11 +18,13 @@
     <td></td>
     <td><b>content<b></td>
     <td><b>button<b></td>
+    <td><b>togglebutton<b></td>
     <td><b>link<b></td>
   </tr>
   <tr>
     <td>cursor on hover</td>
     <td>default</td>
+    <td>pointer</td>
     <td>pointer</td>
     <td>pointer</td>
   </tr>
@@ -34,6 +36,7 @@
     <td></td>
     <td><b>content<b></td>
     <td><b>button<b></td>
+    <td><b>togglebutton<b></td>
     <td><b>link<b></td>
   </tr>
   <tr>
@@ -41,9 +44,11 @@
     <td>✅</td>
     <td>✅</td>
     <td>✅</td>
+    <td>✅</td>
   </tr>
   <tr>
     <td>focus</td>
+    <td>✅(with tabIndex)</td>
     <td>✅</td>
     <td>✅</td>
     <td>✅</td>
@@ -51,7 +56,8 @@
   <tr>
     <td>pressed</td>
     <td>❌</td>
-    <td>❌✅*</td>
+    <td>❌</td>
+    <td>✅</td>
     <td>❌</td>
   </tr>
   <tr>
@@ -62,10 +68,12 @@
     <td></td>
     <td><b>content<b></td>
     <td><b>button<b></td>
+    <td><b>togglebutton<b></td>
     <td><b>link<b></td>
   </tr>
   <tr>
     <td>role</td>
+    <td>✅</td>
     <td>✅</td>
     <td>✅</td>
     <td>✅</td>
@@ -75,23 +83,20 @@
     <td>✅</td>
     <td>✅</td>
     <td>✅</td>
-  </tr>
-  <tr>
-    <td>pressedDescription</td>
-    <td>❌</td>
-    <td>❌✅*</td>
-    <td>❌</td>
+    <td>✅</td>
   </tr>
   <tr>
     <td>activationMsg</td>
     <td>❌</td>
+    <td>✅</td>
     <td>✅</td>
     <td>❌</td>
   </tr>
   <tr>
     <td>deactivationMsg</td>
     <td>❌</td>
-    <td>❌✅*</td>
+    <td>❌</td>
+    <td>✅</td>
     <td>❌</td>
   </tr>
   <tr>
@@ -99,9 +104,11 @@
     <td>✅</td>
     <td>✅</td>
     <td>✅</td>
+    <td>✅</td>
   </tr>
   <tr>
     <td>href</td>
+    <td>❌</td>
     <td>❌</td>
     <td>❌</td>
     <td>✅</td>
@@ -111,15 +118,18 @@
     <td>✅</td>
     <td>✅</td>
     <td>✅</td>
+    <td>✅</td>
   </tr>
   <tr>
     <td>actionCall</td>
     <td>❌</td>
     <td>✅</td>
     <td>✅</td>
+    <td>✅</td>
   </tr>
   <tr>
     <td>focusCall</td>
+    <td>✅</td>
     <td>✅</td>
     <td>✅</td>
     <td>✅</td>
