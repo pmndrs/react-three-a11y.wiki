@@ -27,13 +27,13 @@ You can do it like so.
 ```jsx
 const My3dObject = () => {
   // this const will give you access to the user preferences
-  const userPrefs = useUserPreferences()
+  const { a11yPrefersState } = useUserPreferences()
   const mesh = useRef()
 
   // Rotate mesh every frame
   useFrame(() => {
     //unless the user prefers reduced motion
-    if (!userPrefs.prefersReducedMotion) {
+    if (!a11yPrefersState.prefersReducedMotion) {
       mesh.current.rotation.x = mesh.current.rotation.y += 0.01
     }
   })
@@ -55,14 +55,14 @@ Some user on your website might need a darker / lighter theme. You can adapt you
 ```jsx
 const My3dObject = () => {
   // this const will give you access to the user preferences
-  const userPrefs = useUserPreferences()
+  const { a11yPrefersState } = useUserPreferences()
   const mesh = useRef()
 
   return (
     <mesh
       ref={mesh}>
       <boxBufferGeometry args={[1, 1, 1]} />
-      <meshStandardMaterial color={userPrefs.prefersDarkScheme ? 'darkblue' : 'lightblue'} />
+      <meshStandardMaterial color={a11yPrefersState.prefersDarkScheme ? 'darkblue' : 'lightblue'} />
     </mesh>
   )
 }
